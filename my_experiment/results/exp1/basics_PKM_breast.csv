@@ -1,0 +1,2 @@
+method,dataset,constraint_pct,mean_time,std_time,mean_ari,std_ari,mean_nmi,std_nmi
+PKM,breast,0.01,1.2780657329014502,0.02501193876476136,0.4914245362245552,5.551115123125783e-17,0.46479332792160805,0.0
